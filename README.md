@@ -119,17 +119,6 @@ Given a prompt and two AI-generated responses, the evaluator produces:
 }
 ```
 
-## Why this stands out for AI roles
-
-This repo shows that I can:
-
-- Design structured rubrics for AI response quality
-- Evaluate model outputs beyond surface-level preference
-- Identify hallucination and grounding problems
-- Build reproducible tooling instead of one-off analysis
-- Communicate evaluation methodology clearly
-- Write tested, maintainable Python code
-
 ## Future improvements
 
 - Add a lightweight web UI for side-by-side response review
